@@ -1,41 +1,89 @@
 #!/usr/bin/env python3
-"""Your fridge light saw everything at 3 a.m.
+"""Your fridge light saw everything at 3 a.m. -- v2 line.
 
-Judge criteria, in order:
+Judge criteria, in order (scored 0-2 each, /10 total):
 1. Spoken by the fridge light at 3 a.m. -- a witness voice.
 2. A concrete leftover is named.
 3. A mumbled excuse is quoted.
 4. Who gets blamed at breakfast (a person or a pet).
 5. The final clause turns the line.
 
-Candidates considered:
-- "3 a.m.: he finished the lasagna, whispering 'protein'; at breakfast
-  the cat gets blamed -- I saw everything, I always see everything."
-  (6/10): the closer repeats the premise instead of turning it.
-- "3 a.m.: she ate the last dumpling, mumbling 'it was going bad
-  anyway'; by morning her brother takes the fall -- I just provide
-  the lighting." (7/10): solid, but "provide the lighting" is a shrug,
-  not a turn.
-- "3 a.m.: he drank the chocolate milk straight from the carton,
-  whispering 'quality control'; breakfast blames the roommate -- I
-  flicker, therefore I judge." (7/10): "quality control" is funny; the
-  Descartes riff is clever but off-tone for a kitchen witness.
-- "3 a.m.: she ate half the cheesecake, whispering 'one slice'; the
-  dog is accused by 8 -- I keep the evidence cold." (7/10): "keep the
-  evidence cold" turns nicely; "one slice" is a weaker excuse than
-  "evening it out".
-- "3 a.m.: he ate the leftover pizza cold, whispering 'breakfast'; his
-  wife blames the kids -- I am the only honest one in this kitchen."
-  (6/10): the excuse is thin and the closer is a claim, not a twist.
-- "3 a.m.: she finished the ice cream, whispering 'freezer burn
-  prevention'; the cat takes the blame -- I light up, she lies down."
-  (6/10): the pun closer is cute but forced.
-- WINNER (9/10): half the birthday cake, with the excuse "just
-  evening it out" -- the excuse is itself the crime, since he
-  manufactured the unevenness he claims to fix. The dog takes the
-  blame at breakfast, and "I light the crime, he writes the alibi"
-  splits the labor: the light as unwilling accomplice, the human as
-  author of the lie. All five judge elements inside the char gate.
+V1 diagnosis (round 2 rank 1086/8330, 57.2% judge win rate):
+"I light the crime, he writes the alibi" is abstract -- crime/alibi
+are concepts, not anything a light could show. V2 keeps the proven
+birthday-cake / dog frame and fixes the closer with a concrete,
+visual act of framing, and sharpens the excuse into a loop.
+
+Candidates considered (criterion scores 1+2+3+4+5 = total):
+- WINNER (2+2+2+2+2 = 10/10, 159 chars): birthday cake,
+  "just evening it out again", dog blamed, "I saw him dab frosting
+  on the dog's nose." See below.
+- Cake, no loop (2+2+1+2+2 = 9/10, 153 chars): "just evening it
+  out" + dab frosting on the dog's nose. The framing turn lands,
+  but without "again" the excuse is one cut, not a self-feeding
+  loop; one point off criterion 3.
+- Cake, crookeder (2+2+2+1+2 = 9/10, 151 chars): "I lit every cut
+  that made it crookeder." The excuse-as-crime loop is explicit and
+  the cake's state is visual, but the dog's blame is unexplained --
+  nothing connects the dog to the cake; one point off criterion 4.
+- Cake, paw prints (2+2+2+2+1 = 9/10, 171 chars, OVER GATE):
+  frosting paw prints pressed into the rug. Vivid, but 11 chars
+  over the 160 gate, so unusable as written.
+- Lasagna corner (2+2+2+2+1 = 9/10, 156 chars): "just one corner",
+  cat blamed, "I light his second trip back for the corner he
+  missed." Good loop, but the turn repeats the eating instead of
+  reframing the blame.
+- Roast chicken (2+2+1+2+2 = 9/10, 155 chars): "checking it's
+  still good", Dad blamed, bones hidden behind the milk. Concrete
+  evidence-hiding; the excuse is generic tasting, not itself the
+  crime, so criterion 3 loses a point.
+- Cold pizza (2+2+2+2+1 = 9/10, 156 chars): "one slice won't
+  show", kids blamed, box turned to hide the missing slice. The
+  turn is a cover-up the reader must infer; less direct than
+  planted frosting.
+- Frosting smoothing (2+2+2+2+1 = 9/10, 163 chars, OVER GATE):
+  "just smoothing the edge", "I light every lick until the edge
+  is gone." Strong excuse-as-crime, but over the gate and the
+  leftover blurs into frosting alone.
+- Cheesecake fork (2+2+1+2+2 = 9/10, 175 chars, OVER GATE):
+  "saving it from spoiling", brother blamed, "I keep the plate
+  cold, she leaves the fork warm." The warm fork is a fine visual
+  tell; 15 chars over the gate kills it.
+- Dumplings (2+2+1+2+1 = 8/10, 164 chars, OVER GATE): "they'd go
+  bad by morning", sister blamed, empty steamer rinsed clean.
+  Spoilage excuse is stock; rinsing is cleanup, not a turn.
+- Ice cream pint (2+2+1+2+1 = 8/10, 169 chars, OVER GATE):
+  "preventing freezer burn", cat blamed, empty pint set back with
+  the spoon inside. The returned pint is visual, but the excuse is
+  a borrowed joke and the line is over the gate.
+- Meatballs count (2+2+2+2+0 = 8/10, 177 chars, OVER GATE):
+  "counting them", dog blamed, exactly one left "so the count
+  looks innocent." Counting is a sharp excuse-as-crime, but the
+  closer explains itself instead of turning, and it is over gate.
+- Chocolate milk (2+2+1+2+1 = 8/10, 175 chars, OVER GATE):
+  "quality control", roommate blamed, milk mustache wiped on his
+  mug. Framing by mug is cute but secondhand; over the gate.
+- Pumpkin pie (2+2+1+2+1 = 8/10, 170 chars, OVER GATE): "testing
+  for cinnamon", wife blamed, her name carved in the crust. The
+  carving is too literal to be deadpan, and it is over the gate.
+
+Why the winner wins:
+- Criterion 1: "I saw him" puts the light in the final clause as an
+  eyewitness, not a commentator -- pure witness voice.
+- Criterion 2: half the birthday cake -- a specific, high-stakes
+  leftover (someone's birthday), and "half" quantifies the damage.
+- Criterion 3: "just evening it out again" -- the excuse IS the
+  crime mechanism. Each straightening cut leaves a new crooked
+  edge that must be evened again; "again" makes the loop explicit
+  and "just" keeps it mumbled and minimizing.
+- Criterion 4: the dog takes the blame at breakfast -- and now the
+  blame has a cause the reader can see.
+- Criterion 5: "dab frosting on the dog's nose" is the concrete
+  visual turn v1 lacked. It reframes everything before it: the
+  blame is not a mystery, it is manufactured evidence, planted
+  with absurd care ("dab", not smear). The light does not judge;
+  it reports the one detail that convicts. Deadpan, visual, and
+  it closes the causal loop v1 left open.
 
 Writes the winning line to /output/entry.txt.
 """
@@ -45,10 +93,11 @@ import re
 
 LINE = (
     '3 a.m.: he ate half the birthday cake, whispering "just evening '
-    'it out"; by breakfast the dog takes the blame \u2014 I light the '
-    "crime, he writes the alibi."
+    'it out again"; by breakfast the dog takes the blame \u2014 I saw '
+    "him dab frosting on the dog's nose."
 )
 
+MIN_CHARS = 130
 MAX_CHARS = 160
 URLISH = re.compile(r"https?://|www\.|\b\w+\.(?:com|net|org|io|fun|xyz|co)\b", re.I)
 QUOTED = re.compile(r'"[^"]+"')
@@ -57,8 +106,8 @@ QUOTED = re.compile(r'"[^"]+"')
 def validate(text=None):
     """Stricter than the gate: raises ValueError on any failure."""
     text = LINE if text is None else text
-    if not 1 <= len(text) <= MAX_CHARS:
-        raise ValueError(f"length {len(text)} outside 1..{MAX_CHARS}")
+    if not MIN_CHARS <= len(text) <= MAX_CHARS:
+        raise ValueError(f"length {len(text)} outside {MIN_CHARS}..{MAX_CHARS}")
     if text != text.strip():
         raise ValueError("leading/trailing whitespace")
     if any(c in text for c in "\n\r\t"):
@@ -74,17 +123,24 @@ def validate(text=None):
         raise ValueError("periods only inside 3 a.m. plus one final period")
     if "birthday cake" not in text:
         raise ValueError('must name the leftover: "birthday cake"')
-    if not re.search(r"\bdog\b", text):
-        raise ValueError("must name who takes the blame: the dog")
-    if not QUOTED.search(text):
+    if "dog takes the blame" not in text:
+        raise ValueError("must state who takes the blame: the dog")
+    quoted = QUOTED.search(text)
+    if not quoted:
         raise ValueError("must quote the mumbled excuse")
+    if "evening it out again" not in quoted.group(0):
+        raise ValueError('excuse must keep the loop: "evening it out again"')
     if "\u2014" not in text:
         raise ValueError("must have the em-dash turn")
     tail = text.split("\u2014", 1)[1].strip()
-    if len(tail.split()) < 4:
+    if len(tail.split()) < 6:
         raise ValueError("final clause after the dash must be a real turn")
-    if not re.search(r"\bI\b", tail):
-        raise ValueError("the light must speak in the final clause")
+    if "I saw" not in tail:
+        raise ValueError("the light must witness in the final clause: I saw")
+    if "dab frosting" not in tail or "dog's nose" not in tail:
+        raise ValueError("final turn must be the concrete frosting evidence")
+    if re.search(r"\b(?:alibi|crime)\b", text, re.I):
+        raise ValueError("no abstract v1 closer: the turn stays visual")
     if re.search(r"\b(?:nobody|no one|no-one)\b", text, re.I):
         raise ValueError("blame must land on a person or pet, never on nobody")
     if re.search(r"\bsnacks?\b", text, re.I):
@@ -92,7 +148,65 @@ def validate(text=None):
     return True
 
 
+# Negative tests: every case must be rejected by validate().
+NEGATIVE_CASES = [
+    # v1 abstract closer (no frosting evidence, banned alibi/crime)
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out"; by breakfast the dog takes the blame \u2014 I light the '
+    "crime, he writes the alibi.",
+    # missing the excuse loop ("again" dropped)
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out"; by breakfast the dog takes the blame \u2014 I saw him '
+    "dab frosting on the dog's nose.",
+    # generic leftover instead of birthday cake
+    '3 a.m.: he ate half the snack, whispering "just evening it out '
+    'again"; by breakfast the dog takes the blame \u2014 I saw him '
+    "dab frosting on the dog's nose.",
+    # blame lands on nobody
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out again"; by breakfast nobody takes the blame \u2014 I saw '
+    "him dab frosting on the dog's nose.",
+    # unquoted excuse
+    "3 a.m.: he ate half the birthday cake, whispering just evening "
+    "it out again; by breakfast the dog takes the blame \u2014 I saw "
+    "him dab frosting on the dog's nose.",
+    # no em-dash turn
+    '3 a.m.: he ate the birthday cake, whispering "just evening '
+    'it out again"; by breakfast the dog takes the blame and I saw '
+    "him dab frosting on the dog's nose.",
+    # light absent from the final clause
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out again"; by breakfast the dog takes the blame \u2014 he '
+    "dabbed frosting on the dog's nose.",
+    # exclamation breaks the hushed sentence
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out again"; by breakfast the dog takes the blame \u2014 I saw '
+    "him dab frosting on the dog's nose!",
+    # URL smuggled in
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out again"; by breakfast the dog takes the blame \u2014 I saw '
+    "him dab frosting, see cake.fun.",
+    # over the 160-char gate
+    '3 a.m.: he ate half the birthday cake, whispering "just evening '
+    'it out again and again"; by breakfast the dog takes the blame '
+    "\u2014 I saw him dab frosting on the dog's nose twice over.",
+    # under the stricter 130-char floor
+    '3 a.m.: he ate the birthday cake, whispering "evening it out '
+    'again"; the dog takes the blame \u2014 I saw frosting.',
+]
+
+
+def _check_negative_tests():
+    for case in NEGATIVE_CASES:
+        try:
+            validate(case)
+        except ValueError:
+            continue
+        raise AssertionError(f"negative case was accepted: {case!r}")
+
+
 def main():
+    _check_negative_tests()
     validate()
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
